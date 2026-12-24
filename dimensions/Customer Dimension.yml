@@ -16,7 +16,7 @@ level_attributes:
     label: Customer City
     dataset: customer_address
     key_columns:
-      - CA_ADDRESS_ID
+      - CA_ADDRESS_SK
     name_column: CA_CITY
   - unique_name: Customer Country
     label: Customer Country
@@ -49,7 +49,7 @@ relationships:
   - from:
       dataset: customer
       join_columns:
-        - C_CUSTOMER_ID
+        - C_CURRENT_ADDR_SK
     to:
       level: Customer City
     type: snowflake
